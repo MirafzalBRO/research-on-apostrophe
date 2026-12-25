@@ -1,0 +1,380 @@
+row,site_id,stratum,machine_label,method,wiki_og,wiki_tutuq,count,always_capitalised,stratum_size
+1,S1531,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+2,S0790,targeted,OG,wikipedia,31,0,2,1,279
+3,S0992,random,OG,wikipedia,50,1,2,0,1416
+4,S0285,random,OG,wikipedia,292,0,5,0,1416
+5,S0394,random,OG,wikipedia,528,3,4,0,1416
+6,S0241,random,OG,wikipedia,450,2,6,0,1416
+7,S1511,targeted,OG,wikipedia,24,0,1,1,279
+8,S1665,random,OG,wikipedia,59,0,1,0,1416
+9,S1235,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+10,S1344,targeted,OG,wikipedia,2,1,1,1,279
+11,S0954,random,OG,wikipedia,59,0,2,0,1416
+12,S1278,targeted,OG,wikipedia,1,0,2,0,279
+13,S0679,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+14,S1281,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+15,S0508,random,OG,wikipedia,291,0,3,0,1416
+16,S0556,targeted,OG,wikipedia,4,0,3,0,279
+17,S0927,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+18,S0859,targeted,OG,wikipedia,2,0,2,0,279
+19,S1613,targeted,OG,wikipedia,401,2,1,1,279
+20,S1368,targeted,OG,wikipedia,58,0,1,1,279
+21,S0488,random,OG,wikipedia,506,5,3,0,1416
+22,S0644,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+23,S1109,random,OG,wikipedia,25,0,2,0,1416
+24,S0752,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+25,S1225,targeted,OG,wikipedia,3,0,2,0,279
+26,S1481,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+27,S1287,targeted,OG,wikipedia,1,0,2,0,279
+28,S1350,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+29,S1365,targeted,OG,wikipedia,2,0,1,0,279
+30,S1610,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+31,S0080,random,OG,wikipedia,876,1,16,0,1416
+32,S1451,targeted,OG,wikipedia,1,0,1,0,279
+33,S0393,random,OG,wikipedia,2850,3,4,0,1416
+34,S1380,targeted,OG,wikipedia,4,0,1,0,279
+35,S0359,targeted,OG,wikipedia,732,0,4,1,279
+36,S1320,targeted,OG,wikipedia,3,0,1,0,279
+37,S0603,targeted,OG,wikipedia,168,0,3,1,279
+38,S1540,random,OG,wikipedia,25,0,1,0,1416
+39,S0937,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+40,S0325,random,OG,wikipedia,746,3,5,0,1416
+41,S1460,random,OG,wikipedia,5691,64,1,0,1416
+42,S0250,random,OG,wikipedia,1740,3,6,0,1416
+43,S1452,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+44,S0322,random,OG,wikipedia,210,0,5,0,1416
+45,S1530,targeted,OG,wikipedia,5,0,1,1,279
+46,S0574,targeted,OG,wikipedia,88,0,3,1,279
+47,S1555,targeted,OG,wikipedia,1,0,1,0,279
+48,S0802,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+49,S0706,targeted,OG,wikipedia,2,0,2,0,279
+50,S0674,targeted,NOT_OG,claude-review: apostrophe separating a suffix from a foreign name: Buffalo'dan (from Buffalo),0,0,2,1,279
+51,S1690,targeted,OG,wikipedia,5,0,1,1,279
+52,S1133,targeted,OG,wikipedia,3,0,2,0,279
+53,S1330,targeted,OG,wikipedia,92,0,1,1,279
+54,S1644,targeted,OG,wikipedia,3,0,1,0,279
+55,S1440,random,OG,wikipedia,609,0,1,0,1416
+56,S0880,targeted,OG,wikipedia,132,10,2,0,279
+57,S1321,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+58,S1347,targeted,OG,wikipedia,6,0,1,1,279
+59,S0822,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+60,S0773,random,OG,wikipedia,40,0,2,0,1416
+61,S1589,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+62,S0920,targeted,OG,wikipedia,1,0,2,0,279
+63,S1524,targeted,OG,wikipedia,194,2,1,1,279
+64,S0870,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+65,S0728,targeted,OG,wikipedia,4,0,2,0,279
+66,S0748,targeted,OG,wikipedia,167,0,2,1,279
+67,S1038,targeted,OG,wikipedia,916,7,2,1,279
+68,S1177,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+69,S1070,targeted,OG,wikipedia,2828,3,2,1,279
+70,S1255,targeted,OG,wikipedia,1,0,2,0,279
+71,S1274,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+72,S1129,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+73,S1146,targeted,OG,wikipedia,20,0,2,1,279
+74,S0326,random,OG,wikipedia,1481,3,5,0,1416
+75,S1672,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+76,S0489,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,3,0,279
+77,S1068,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+78,S0904,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+79,S0727,targeted,OG,wikipedia,3,0,2,0,279
+80,S1598,targeted,OG,wikipedia,1,0,1,0,279
+81,S0411,targeted,OG,wikipedia,117,0,4,1,279
+82,S1106,targeted,OG,wikipedia,1,0,2,0,279
+83,S0857,random,OG,wikipedia,45,0,2,0,1416
+84,S0543,targeted,OG,wikipedia,53,0,3,1,279
+85,S0794,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+86,S1356,targeted,OG,wikipedia,77,0,1,1,279
+87,S0272,targeted,OG,wikipedia,4313,9,5,1,279
+88,S1645,targeted,OG,wikipedia,2,0,1,0,279
+89,S0860,targeted,OG,wikipedia,3,0,2,0,279
+90,S0998,targeted,OG,wikipedia,1,0,2,0,279
+91,S0703,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+92,S1246,targeted,OG,wikipedia,4,0,2,0,279
+93,S1126,targeted,OG,wikipedia,4,0,2,0,279
+94,S1353,targeted,OG,wikipedia,63,5,1,0,279
+95,S0045,random,OG,wikipedia,987,0,29,0,1416
+96,S0594,targeted,OG,wikipedia,1,0,3,0,279
+97,S0523,targeted,OG,wikipedia,1316,4,3,1,279
+98,S0864,random,OG,wikipedia,35,0,2,0,1416
+99,S0645,random,OG,wikipedia,339,0,2,0,1416
+100,S0967,random,OG,wikipedia,77,2,2,0,1416
+101,S1500,targeted,OG,wikipedia,4,0,1,1,279
+102,S1662,random,OG,wikipedia,151,1,1,0,1416
+103,S1058,random,OG,wikipedia,559,0,2,0,1416
+104,S0769,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+105,S1454,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+106,S0680,targeted,OG,wikipedia,2,0,2,0,279
+107,S1122,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+108,S1081,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+109,S0893,targeted,OG,wikipedia,4,0,2,0,279
+110,S1284,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+111,S0160,random,OG,wikipedia,1908,6,9,0,1416
+112,S1503,targeted,OG,wikipedia,43,0,1,1,279
+113,S1168,targeted,OG,wikipedia,3,0,2,0,279
+114,S1664,targeted,OG,wikipedia,59,1,1,1,279
+115,S0262,random,OG,wikipedia,1221,9,6,0,1416
+116,S0473,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,3,0,279
+117,S1433,random,OG,wikipedia,416,0,1,0,1416
+118,S0627,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+119,S0681,targeted,OG,wikipedia,3,0,2,0,279
+120,S1304,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+121,S1239,targeted,OG,wikipedia,1,0,2,0,279
+122,S1619,targeted,OG,wikipedia,441,2,1,1,279
+123,S0888,targeted,OG,wikipedia,4,0,2,0,279
+124,S1138,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+125,S0545,targeted,OG,wikipedia,2,0,3,0,279
+126,S1157,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+127,S0795,targeted,OG,wikipedia,38,5,2,0,279
+128,S1376,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+129,S1103,targeted,OG,wikipedia,1,0,2,0,279
+130,S1114,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+131,S0705,targeted,OG,wikipedia,315,1,2,1,279
+132,S1210,targeted,OG,wikipedia,2,0,2,0,279
+133,S1030,targeted,OG,wikipedia,4,0,2,0,279
+134,S1374,targeted,OG,wikipedia,1,0,1,0,279
+135,S1617,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+136,S0781,targeted,OG,wikipedia,94,0,2,1,279
+137,S1456,targeted,OG,wikipedia,128,0,1,1,279
+138,S1363,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+139,S1164,targeted,OG,wikipedia,6,1,2,0,279
+140,S0707,targeted,OG,wikipedia,3,0,2,0,279
+141,S1236,targeted,OG,wikipedia,3,0,2,0,279
+142,S1509,random,OG,wikipedia,2260,4,1,0,1416
+143,S1616,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+144,S0896,targeted,OG,wikipedia,3,0,2,0,279
+145,S1441,targeted,OG,wikipedia,1,0,1,0,279
+146,S0793,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+147,S1327,targeted,OG,wikipedia,1,0,1,0,279
+148,S1118,targeted,OG,wikipedia,4150,19,2,1,279
+149,S1683,random,OG,wikipedia,7,0,1,0,1416
+150,S1677,random,OG,wikipedia,112,1,1,0,1416
+151,S0072,random,OG,wikipedia,2445,5,17,0,1416
+152,S0132,random,OG,wikipedia,546,1,10,0,1416
+153,S1267,random,OG,wikipedia,172,2,2,0,1416
+154,S1011,targeted,OG,wikipedia,2,0,2,0,279
+155,S0408,targeted,OG,wikipedia,3,0,4,0,279
+156,S0733,random,OG,wikipedia,47,0,2,0,1416
+157,S0835,targeted,OG,wikipedia,2,0,2,0,279
+158,S0242,random,OG,wikipedia,2737,19,6,0,1416
+159,S0689,targeted,OG,wikipedia,2,0,2,0,279
+160,S1092,targeted,OG,wikipedia,4,0,2,0,279
+161,S1455,targeted,OG,wikipedia,744,3,1,1,279
+162,S1218,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+163,S1512,random,OG,wikipedia,393,3,1,0,1416
+164,S1165,targeted,OG,wikipedia,6,1,2,0,279
+165,S0910,targeted,OG,wikipedia,4,0,2,0,279
+166,S1229,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+167,S1444,targeted,OG,wikipedia,8,0,1,1,279
+168,S1450,targeted,OG,wikipedia,1,0,1,0,279
+169,S0777,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+170,S1366,targeted,OG,wikipedia,97,4,1,1,279
+171,S1415,targeted,OG,wikipedia,111,6,1,0,279
+172,S1127,targeted,OG,wikipedia,4,0,2,1,279
+173,S1653,targeted,OG,wikipedia,1,0,1,0,279
+174,S1576,random,OG,wikipedia,158,0,1,0,1416
+175,S1407,targeted,OG,wikipedia,34,1,1,1,279
+176,S1447,targeted,OG,wikipedia,2,0,1,0,279
+177,S1345,targeted,OG,wikipedia,53,0,1,1,279
+178,S1532,targeted,OG,wikipedia,2,0,1,0,279
+179,S0658,targeted,OG,wikipedia,1,0,2,0,279
+180,S1153,targeted,OG,wikipedia,4,0,2,1,279
+181,S0448,targeted,OG,wikipedia,3,0,4,0,279
+182,S1513,targeted,OG,wikipedia,29,2,1,0,279
+183,S0421,targeted,OG,wikipedia,1100,59,4,1,279
+184,S0800,targeted,OG,wikipedia,4,0,2,0,279
+185,S0446,targeted,OG,wikipedia,235,3,4,1,279
+186,S0986,random,OG,wikipedia,22,0,2,0,1416
+187,S1056,random,OG,wikipedia,87,1,2,0,1416
+188,S1204,random,OG,wikipedia,86,1,2,0,1416
+189,S0852,random,OG,wikipedia,112,0,2,0,1416
+190,S1171,targeted,OG,wikipedia,4,0,2,0,279
+191,S0432,targeted,OG,wikipedia,4,0,4,0,279
+192,S0356,targeted,OG,wikipedia,3,0,4,0,279
+193,S0754,random,OG,wikipedia,11571,0,2,0,1416
+194,S1505,random,OG,wikipedia,179,2,1,0,1416
+195,S1144,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+196,S1564,random,OG,wikipedia,106,0,1,0,1416
+197,S1523,targeted,OG,wikipedia,1,0,1,0,279
+198,S1325,targeted,OG,wikipedia,1,0,1,0,279
+199,S1527,targeted,OG,wikipedia,3,0,1,1,279
+200,S1587,targeted,OG,wikipedia,1,0,1,0,279
+201,S1553,random,OG,wikipedia,135,2,1,0,1416
+202,S0027,random,OG,wikipedia,29149,37,44,0,1416
+203,S0858,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+204,S0867,targeted,OG,wikipedia,1,0,2,0,279
+205,S1220,targeted,OG,wikipedia,2,1,2,0,279
+206,S0829,targeted,OG,wikipedia,3,0,2,0,279
+207,S1134,targeted,OG,wikipedia,2,0,2,0,279
+208,S0334,targeted,OG,wikipedia,153,0,5,1,279
+209,S0903,targeted,OG,wikipedia,66,0,2,1,279
+210,S0155,random,OG,wikipedia,4128,11,9,0,1416
+211,S1241,random,OG,wikipedia,75,0,2,0,1416
+212,S0682,random,OG,wikipedia,275,2,2,0,1416
+213,S1537,targeted,OG,wikipedia,158,0,1,1,279
+214,S1317,targeted,OG,wikipedia,1,0,1,0,279
+215,S0931,targeted,OG,wikipedia,3,0,2,0,279
+216,S0740,random,OG,wikipedia,309,1,2,0,1416
+217,S0518,random,OG,wikipedia,63,0,3,0,1416
+218,S1196,targeted,OG,wikipedia,31,0,2,1,279
+219,S0783,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+220,S0376,targeted,OG,wikipedia,1,0,4,0,279
+221,S1082,targeted,OG,wikipedia,2,0,2,0,279
+222,S1324,targeted,OG,wikipedia,75,0,1,1,279
+223,S0288,random,OG,wikipedia,7867,26,5,0,1416
+224,S0461,targeted,OG,wikipedia,3,0,3,0,279
+225,S0351,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,4,0,279
+226,S0734,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+227,S1005,targeted,OG,wikipedia,1,0,2,0,279
+228,S1185,random,OG,wikipedia,34,0,2,0,1416
+229,S0040,targeted,OG,wikipedia,13602,23,31,1,279
+230,S1367,targeted,OG,wikipedia,400,1,1,1,279
+231,S1159,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,1,279
+232,S1464,targeted,OG,wikipedia,204,0,1,1,279
+233,S0195,random,OG,wikipedia,1373,17,7,0,1416
+234,S0576,targeted,OG,wikipedia,4,1,3,0,279
+235,S0191,random,OG,wikipedia,585,2,7,0,1416
+236,S1105,targeted,NOT_OG,claude-review: apostrophe separating a suffix from a foreign name: Radio'da (TogiNet Radio),0,0,2,1,279
+237,S0932,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+238,S0478,targeted,OG,wikipedia,90,0,3,1,279
+239,S0761,random,OG,wikipedia,16,0,2,0,1416
+240,S1340,targeted,OG,wikipedia,2,0,1,0,279
+241,S0223,targeted,OG,wikipedia,460,1,6,1,279
+242,S1179,targeted,OG,wikipedia,15,1,2,0,279
+243,S1438,targeted,OG,wikipedia,18,1,1,0,279
+244,S0961,targeted,OG,wikipedia,1,0,2,0,279
+245,S0414,random,OG,wikipedia,256,0,4,0,1416
+246,S0868,targeted,OG,wikipedia,1,0,2,0,279
+247,S0862,targeted,NOT_OG,claude-review: apostrophe inside an Irish surname: O'Flynn (o'Flinning),0,0,2,0,279
+248,S0999,targeted,OG,wikipedia,1,0,2,0,279
+249,S0647,targeted,OG,wikipedia,8,1,2,0,279
+250,S0656,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+251,S1219,random,OG,wikipedia,5,0,2,0,1416
+252,S1032,targeted,OG,wikipedia,1,0,2,0,279
+253,S1167,targeted,OG,wikipedia,1,0,2,0,279
+254,S1083,random,OG,wikipedia,73,0,2,0,1416
+255,S1014,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+256,S0525,random,OG,wikipedia,188,0,3,0,1416
+257,S0820,targeted,OG,wikipedia,112,6,2,0,279
+258,S1291,targeted,OG,wikipedia,2,0,2,1,279
+259,S1222,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+260,S1010,random,OG,wikipedia,54,0,2,0,1416
+261,S0459,targeted,OG,wikipedia,2,0,3,0,279
+262,S0246,random,OG,wikipedia,1080,8,6,0,1416
+263,S0108,random,OG,wikipedia,3993,8,12,0,1416
+264,S1663,targeted,OG,wikipedia,1,0,1,0,279
+265,S0455,targeted,OG,wikipedia,910,4,3,1,279
+266,S0271,random,OG,wikipedia,129,0,6,0,1416
+267,S1131,random,OG,wikipedia,120,0,2,0,1416
+268,S0026,random,OG,wikipedia,5409,41,44,0,1416
+269,S1670,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+270,S0850,targeted,OG,wikipedia,4,0,2,0,279
+271,S1479,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+272,S1647,targeted,OG,wikipedia,4,0,1,0,279
+273,S1600,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+274,S0618,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+275,S1515,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+276,S0695,targeted,OG,wikipedia,1,0,2,0,279
+277,S0746,targeted,OG,wikipedia,1,0,2,0,279
+278,S1538,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+279,S1063,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+280,S1110,random,OG,wikipedia,2039,4,2,0,1416
+281,S1051,targeted,OG,wikipedia,8,1,2,0,279
+282,S1498,random,OG,wikipedia,1543,2,1,0,1416
+283,S1282,random,OG,wikipedia,274,0,2,0,1416
+284,S1200,targeted,OG,wikipedia,2,0,2,0,279
+285,S0657,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+286,S1031,targeted,OG,wikipedia,2,0,2,0,279
+287,S0923,targeted,NOT_OG,claude-review: apostrophe inside an Irish surname: O'Shaughnessy (O'Shannessi),0,0,2,1,279
+288,S1614,random,OG,wikipedia,32,0,1,0,1416
+289,S0871,targeted,OG,wikipedia,1,0,2,0,279
+290,S0816,targeted,OG,wikipedia,3,0,2,0,279
+291,S0688,targeted,OG,wikipedia,120,0,2,1,279
+292,S1579,targeted,OG,wikipedia,4,0,1,1,279
+293,S0278,random,OG,wikipedia,370,0,5,0,1416
+294,S1322,targeted,OG,wikipedia,1,0,1,0,279
+295,S1669,targeted,OG,wikipedia,90,0,1,1,279
+296,S1254,targeted,OG,wikipedia,1,0,2,0,279
+297,S0431,targeted,OG,wikipedia,3,0,4,0,279
+298,S1290,targeted,OG,wikipedia,1,0,2,0,279
+299,S1104,targeted,OG,wikipedia,2,0,2,0,279
+300,S0861,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+301,S0101,random,OG,wikipedia,2518,27,13,0,1416
+302,S0872,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+303,S0882,random,OG,wikipedia,134,0,2,0,1416
+304,S0323,random,OG,wikipedia,932,5,5,0,1416
+305,S0482,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,3,0,279
+306,S1399,targeted,OG,wikipedia,3,0,1,0,279
+307,S0969,random,OG,wikipedia,248,0,2,0,1416
+308,S0316,random,OG,wikipedia,41,0,5,0,1416
+309,S1089,random,OG,wikipedia,84,1,2,0,1416
+310,S0951,random,OG,wikipedia,188,0,2,0,1416
+311,S1384,targeted,OG,wikipedia,20,1,1,1,279
+312,S0633,random,OG,wikipedia,167,2,2,0,1416
+313,S1627,targeted,OG,wikipedia,3,0,1,0,279
+314,S0738,random,OG,wikipedia,150,0,2,0,1416
+315,S1420,random,OG,wikipedia,243,3,1,0,1416
+316,S0327,random,OG,wikipedia,499,5,5,0,1416
+317,S1544,targeted,OG,wikipedia,1,0,1,0,279
+318,S0162,random,OG,wikipedia,752,3,8,0,1416
+319,S0902,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+320,S0711,targeted,OG,wikipedia,2,0,2,0,279
+321,S1121,targeted,OG,wikipedia,9,2,2,0,279
+322,S0946,targeted,OG,wikipedia,4,0,2,0,279
+323,S0638,random,OG,wikipedia,44,0,2,0,1416
+324,S1237,targeted,OG,wikipedia,2,0,2,0,279
+325,S1002,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+326,S1243,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+327,S1076,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+328,S1021,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+329,S0768,targeted,OG,wikipedia,14,0,2,1,279
+330,S0028,random,OG,wikipedia,4833,33,41,0,1416
+331,S1151,targeted,OG,wikipedia,11,1,2,0,279
+332,S1528,targeted,OG,wikipedia,405,1,1,1,279
+333,S0588,random,OG,wikipedia,80,2,3,0,1416
+334,S0112,random,OG,wikipedia,1438,45,12,0,1416
+335,S0659,targeted,OG,wikipedia,11,1,2,0,279
+336,S1155,random,OG,wikipedia,25,0,2,0,1416
+337,S1339,targeted,OG,wikipedia,11,0,1,1,279
+338,S0869,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+339,S0887,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+340,S1680,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+341,S1351,random,OG,wikipedia,426,2,1,0,1416
+342,S1012,targeted,OG,wikipedia,1687,8,2,1,279
+343,S0406,random,OG,wikipedia,49,1,4,0,1416
+344,S0831,targeted,OG,wikipedia,4,0,2,0,279
+345,S1249,targeted,OG,wikipedia,1,0,2,0,279
+346,S0515,random,OG,wikipedia,70,0,3,0,1416
+347,S1621,targeted,OG,wikipedia,2,0,1,0,279
+348,S1004,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+349,S1341,targeted,OG,wikipedia,66,0,1,1,279
+350,S1678,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+351,S1211,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+352,S1394,targeted,OG,wikipedia,1,0,1,0,279
+353,S0479,targeted,OG,wikipedia,90,1,3,1,279
+354,S0921,targeted,OG,wikipedia,1,0,2,0,279
+355,S1474,targeted,OG,wikipedia,95,0,1,1,279
+356,S1093,targeted,OG,wikipedia,4,0,2,0,279
+357,S1539,random,OG,wikipedia,425,1,1,0,1416
+358,S0806,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279
+359,S0709,random,OG,wikipedia,6,0,2,0,1416
+360,S0764,random,OG,wikipedia,5,0,2,0,1416
+361,S1314,targeted,OG,wikipedia,4,0,1,0,279
+362,S1099,random,OG,wikipedia,1310,4,2,0,1416
+363,S1517,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+364,S1067,targeted,OG,wikipedia,1,0,2,0,279
+365,S0611,random,OG,wikipedia,44,1,3,0,1416
+366,S0836,targeted,OG,wikipedia,115,3,2,1,279
+367,S1323,targeted,OG,wikipedia,47,1,1,1,279
+368,S1150,random,OG,wikipedia,27,0,2,0,1416
+369,S0684,targeted,OG,wikipedia,1828,6,2,1,279
+370,S0715,targeted,OG,wikipedia,2,0,2,0,279
+371,S1285,targeted,OG,wikipedia,4,0,2,0,279
+372,S1671,targeted,OG,wikipedia,1,0,1,0,279
+373,S1066,targeted,OG,wikipedia,1,0,2,0,279
+374,S1522,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,0,279
+375,S1348,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,1,1,279
+376,S0047,random,OG,wikipedia,12206,50,28,0,1416
+377,S1661,targeted,OG,wikipedia,750,0,1,1,279
+378,S0947,targeted,OG,wikipedia,3,0,2,0,279
+379,S0944,targeted,OG,claude-review: not in corpus; inflected or misspelt form of an oʻ/gʻ word,0,0,2,0,279

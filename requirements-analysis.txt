@@ -1,0 +1,14 @@
+# CPU reanalysis, figures, tables (tested with Python 3.13 on Linux, 15 Dec 2026)
+numpy==2.5.3
+scipy==1.18.1
+statsmodels==0.15.0
+pandas==3.0.5
+matplotlib==3.11.2
+rapidfuzz==3.14.7
+openpyxl==3.1.5
+pyarrow==26.0.1
+transformers==5.27.1   # tokenizer only; PyTorch is not needed for the reanalysis
+tokenizers==0.23.3
+huggingface_hub==2.7.0
+pytest==9.1.1
+# manuscript build additionally needs: pandoc (>= 3), Node.js with the `playwright` npm package and Chromium

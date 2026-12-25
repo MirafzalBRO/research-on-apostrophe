@@ -1,0 +1,50 @@
+{
+ "site_types_recount": 1695,
+ "site_types_sites_csv": 1695,
+ "occurrences_recount": 9271,
+ "occurrences_sites_csv": 9271,
+ "sites_csv_counts_match": true,
+ "exception_types": 4,
+ "exception_occurrences": 8,
+ "exception_questions": [
+  113,
+  114,
+  116,
+  117,
+  296,
+  297,
+  314,
+  315
+ ],
+ "changed_occurrences": 9263,
+ "marks_after_og": {
+  "U+0027": 9243,
+  "U+02BB": 28
+ },
+ "marks_not_after_og_never_changed": {
+  "U+0027": 978,
+  "U+02BC": 4
+ },
+ "distinct_words": 1632,
+ "questions_with_any_site": 898,
+ "site_types_always_capitalised": 72,
+ "validation_sample": {
+  "targeted": 279,
+  "random": 100,
+  "random_from": 1416,
+  "total_rows": 379,
+  "occurrences_covered": 1064
+ },
+ "decision_basis": {
+  "wikipedia, >=95% oʻ/gʻ": 818,
+  "wikipedia, >=95% oʻ/gʻ (occurrences)": 7396,
+  "wikipedia, unanimous": 772,
+  "wikipedia, unanimous (occurrences)": 1686,
+  "absent from Wikipedia, default OG": 82,
+  "absent from Wikipedia, default OG (occurrences)": 145,
+  "wikipedia, <95% oʻ/gʻ (low margin)": 19,
+  "wikipedia, <95% oʻ/gʻ (low margin) (occurrences)": 36,
+  "individual AI review, NOT oʻ/gʻ": 4,
+  "individual AI review, NOT oʻ/gʻ (occurrences)": 8
+ }
+}

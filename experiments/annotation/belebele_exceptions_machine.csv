@@ -1,0 +1,5 @@
+site_id,word,mark_index,count,wiki_og,wiki_tutuq,machine_label,method
+S0674,buffalo'dan,7,2,0,0,NOT_OG,claude-review: apostrophe separating a suffix from a foreign name: Buffalo'dan (from Buffalo)
+S0862,o'flinning,1,2,0,0,NOT_OG,claude-review: apostrophe inside an Irish surname: O'Flynn (o'Flinning)
+S0923,o'shannessi,1,2,0,0,NOT_OG,claude-review: apostrophe inside an Irish surname: O'Shaughnessy (O'Shannessi)
+S1105,radio'da,5,2,0,0,NOT_OG,claude-review: apostrophe separating a suffix from a foreign name: Radio'da (TogiNet Radio)

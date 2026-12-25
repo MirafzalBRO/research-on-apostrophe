@@ -1,0 +1,10 @@
+{"n_items": 900, "all_conditions_complete": true, "T2_pass": true, "V1_balanced_acc_C1": 0.5770761094538814, "V1_band": "pass"}
+C2: acc 0.591 diff +0.010 [-0.0011013215859031478, 0.021229050279329642], flips 0.049, dNF -2.9 pts, holm p vs C1 1.000
+C3: acc 0.591 diff +0.010 [-0.004469273743016755, 0.025302530253025313], flips 0.066, dNF -1.2 pts, holm p vs C1 1.000
+C4: acc 0.591 diff +0.010 [-0.0033149171270718814, 0.023255813953488413], flips 0.064, dNF -1.3 pts, holm p vs C1 1.000
+C5: acc 0.587 diff +0.006 [-0.006681514476614692, 0.01866081229418226], flips 0.053, dNF -2.4 pts, holm p vs C1 1.000
+C6: acc 0.591 diff +0.010 [-0.0022026431718061845, 0.022396416573348232], flips 0.047, dNF -3.1 pts, holm p vs C1 1.000
+C7: acc 0.587 diff +0.006 [-0.015384615384615441, 0.025612472160356337], flips 0.132, dNF +5.4 pts, holm p vs C1 1.000
+NF: acc 0.591 diff +0.010 [-0.004474272930648726, 0.024471635150166815], flips 0.078, dNF +nan pts, holm p vs C1 nan
+H2: {"N_form": "C3", "acc_diff_N_minus_C6": -0.0025000000000000577, "mcnemar_p_N_vs_C6": 0.8679394004284404, "supported": false}
+H3: {"drop_C7": -0.005555555555555536, "largest_apostrophe_drop": -0.005555555555555536, "diff": 0.0, "diff_ci95": [-0.021158129175946505, 0.016703786191536674], "holm_p_C7_vs_C1": 1.0, "supported": false}

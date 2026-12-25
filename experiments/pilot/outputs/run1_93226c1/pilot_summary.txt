@@ -1,0 +1,11 @@
+NO-GO (V1: no model reached 40% balanced accuracy on C1): redesign per protocol §10
+
+Qwen/Qwen2.5-7B-Instruct: C1 balanced acc 0.39 [0.29, 0.50], plain acc 0.42 (majority baseline 0.49); class counts {'A': 21, 'B': 49, 'C': 11, 'D': 19}; T2 True; T4 0.79 h; N = C1
+  primary analysis (NF-complete items; excluded: [516, 622]):
+  C2: flips 0.04 (harmful 3, helpful 0), delta vs NF -7.1 pts, MACS 0.0365, acc diff -0.03, extra tokens -0.01
+  C3: flips 0.06 (harmful 0, helpful 3), delta vs NF -5.1 pts, MACS 0.0293, acc diff +0.03, extra tokens -0.76
+  C4: flips 0.06 (harmful 4, helpful 1), delta vs NF -5.1 pts, MACS 0.0403, acc diff -0.03, extra tokens -0.14
+  C5: flips 0.06 (harmful 3, helpful 1), delta vs NF -5.1 pts, MACS 0.0271, acc diff -0.02, extra tokens +0.00
+  C6: flips 0.02 (harmful 1, helpful 0), delta vs NF -9.2 pts, MACS 0.0289, acc diff -0.01, extra tokens -0.24
+  C7: flips 0.14 (harmful 4, helpful 6), delta vs NF 3.1 pts, MACS 0.1089, acc diff +0.02, extra tokens -4.12
+  NF: flips 0.11 (harmful 4, helpful 3), delta vs NF nan pts, MACS 0.0520, acc diff -0.01, extra tokens +3.94

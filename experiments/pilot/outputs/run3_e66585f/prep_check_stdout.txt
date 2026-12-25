@@ -1,0 +1,55 @@
+{
+ "n_items": 700,
+ "n_with_og": 554,
+ "pilot_subjects": {
+  "Physics": 14,
+  "Chemistry": 14,
+  "Native L&L": 15,
+  "Geography": 14,
+  "History": 14,
+  "Biology": 14,
+  "Maths": 15
+ },
+ "pilot_gold": {
+  "A": 21,
+  "C": 11,
+  "B": 49,
+  "D": 19
+ },
+ "all_gold": {
+  "C": 80,
+  "A": 155,
+  "D": 119,
+  "B": 346
+ },
+ "transformation_problems": {
+  "516": [
+   "NF exact check failed"
+  ],
+  "618": [
+   "NF exact check failed"
+  ],
+  "622": [
+   "NF exact check failed"
+  ]
+ },
+ "sites_per_pilot_item": {
+  "6": 4,
+  "2": 14,
+  "1": 34,
+  "5": 7,
+  "4": 9,
+  "3": 12,
+  "9": 3,
+  "12": 1,
+  "11": 1,
+  "10": 2,
+  "8": 4,
+  "18": 1,
+  "7": 5,
+  "13": 1,
+  "26": 1,
+  "17": 1
+ },
+ "tokenizers": {}
+}

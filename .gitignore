@@ -1,0 +1,32 @@
+# Secrets
+.env
+*.env
+secrets/
+*credentials*.json
+*token*.txt
+
+# Data and model outputs (store large files outside git)
+data/raw/
+data/cache/
+*.parquet
+*.safetensors
+*.bin
+
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Downloaded model folders (run_pilot.py)
+experiments/pilot/models/
+experiments/belebele/models/
+
+# Third-party inputs downloaded for the reanalysis (pinned revisions; see analysis/README.md)
+data/belebele
+data/qwen_tokenizer
+data/wikipedia
+
+# Manuscript build intermediates
+manuscript/build/*.html
+manuscript/build/_pdf.js

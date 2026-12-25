@@ -1,0 +1,8 @@
+# Model run (Google Colab, Tesla T4), as recorded in experiments/belebele/outputs/run_d034ebb/pip_freeze.txt
+torch==2.14.1
+transformers==5.27.1
+bitsandbytes==0.51.0
+accelerate==1.16.0
+huggingface_hub
+pandas
+numpy

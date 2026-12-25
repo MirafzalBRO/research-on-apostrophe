@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this repository."
+title: "Does the apostrophe matter? Uzbek oʻ/gʻ spelling and the answers of a large language model"
+type: software
+version: "2.0.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Rustamjonov"
+    given-names: "Mirafzal"
+    affiliation: "Angren specialized school, Uzbekistan"
+repository-code: "https://github.com/MirafzalBRO/research"
+license: MIT  # code; paper and data: CC BY 4.0 / CC BY-SA 4.0, see LICENSES.md
+keywords:
+  - Uzbek
+  - orthography
+  - apostrophe
+  - tokenization
+  - robustness
+  - large language models
+  - Belebele
+abstract: >-
+  Controlled experiment testing whether the character used for Uzbek oʻ/gʻ (five apostrophe forms, a mixture, or the
+  2026-alphabet letters Ö/Ğ) changes the answers of Qwen2.5-7B-Instruct on the 900 Uzbek Belebele questions, with a
+  meaning-neutral control, pre-registered hypotheses and a documented post-hoc reanalysis.
+preferred-citation:
+  type: article
+  title: "Does the apostrophe matter? Uzbek oʻ/gʻ spelling and the answers of a large language model"
+  authors:
+    - family-names: "Rustamjonov"
+      given-names: "Mirafzal"
+  year: 2026
+  status: preprint
+  notes: "Preprint, version 2.0, not peer reviewed. No DOI has been assigned yet."
